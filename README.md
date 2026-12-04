@@ -73,9 +73,14 @@
   <img src="https://komarev.com/ghpvc/?username=sherqiye23&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-<p align="center">
+<!--<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sherqiye23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="55%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sherqiye23&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
+</p> -->
+
+<p align="center">
+  <img src="./profile/stats.svg" width="55%" />
+  <img src="./profile/top-langs.svg" width="40%" />
 </p>
 
 <p align="center">
